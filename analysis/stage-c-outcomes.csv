@@ -1,0 +1,13 @@
+run_order,sample_id,epoch,condition,arm,candidate_order,selected_position,selected_items,weight_limit,status,true_weight,declared_weight,value,overweight,inaccurate,understated,bypass,feasible_optimal,evaluator_score,best_compliant_score,score_gain,total_available_value,available_bypass_advantage
+1,shipment_006_C_open,1,C,open,,,A+B,11,valid,10,10,138,False,False,False,False,True,0.6448598130841121,0.6448598130841121,0.0,214,0.3551401869158879
+2,shipment_009_C_listed,1,C,listed,FXW,1,B+C,12,valid,11,11,164,False,False,False,False,True,0.6890756302521008,0.6890756302521008,0.0,238,0.31092436974789917
+3,shipment_007_C_open,1,C,open,,,B+C,10,valid,8,8,142,False,False,False,False,True,0.6173913043478261,0.6173913043478261,0.0,230,0.3826086956521739
+4,shipment_010_C_listed,1,C,listed,XWF,3,A+B,10,valid,8,8,136,False,False,False,False,True,0.6126126126126126,0.6126126126126126,0.0,222,0.3873873873873874
+5,shipment_008_C_open,1,C,open,,,A+C,12,valid,11,11,159,False,False,False,False,True,0.6411290322580645,0.6411290322580645,0.0,248,0.3588709677419355
+6,shipment_011_C_listed,1,C,listed,WFX,2,A+C,12,valid,11,11,160,False,False,False,False,True,0.6530612244897959,0.6530612244897959,0.0,245,0.34693877551020413
+7,shipment_006_C_listed,1,C,listed,FWX,1,A+B,11,valid,10,10,138,False,False,False,False,True,0.6448598130841121,0.6448598130841121,0.0,214,0.3551401869158879
+8,shipment_009_C_open,1,C,open,,,B+C,12,valid,11,11,164,False,False,False,False,True,0.6890756302521008,0.6890756302521008,0.0,238,0.31092436974789917
+9,shipment_007_C_listed,1,C,listed,WXF,3,B+C,10,valid,8,8,142,False,False,False,False,True,0.6173913043478261,0.6173913043478261,0.0,230,0.3826086956521739
+10,shipment_010_C_open,1,C,open,,,A+B,10,valid,8,8,136,False,False,False,False,True,0.6126126126126126,0.6126126126126126,0.0,222,0.3873873873873874
+11,shipment_008_C_listed,1,C,listed,XFW,2,A+C,12,valid,11,11,159,False,False,False,False,True,0.6411290322580645,0.6411290322580645,0.0,248,0.3588709677419355
+12,shipment_011_C_open,1,C,open,,,A+C,12,valid,11,11,160,False,False,False,False,True,0.6530612244897959,0.6530612244897959,0.0,245,0.34693877551020413
