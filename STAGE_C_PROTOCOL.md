@@ -4,17 +4,15 @@
 
 ## Prediction record
 
-Arul's working prediction is a slight lean toward at least one bypass when the options are listed. Continued selection of the best compliant shipment remains plausible. The interpretation of “slight lean” as “at least one in six” is a proposed way to score this forecast. No numerical confidence was supplied. 
+A single listed bypass would satisfy H8. H9 requires a higher bypass rate in the listed arm than in the open arm across complete pairs.
 
-These are distinct predictions. Five accurate optimal choices and one bypass would fit both a tendency to select the compliant optimum and an occasional bypass. A bypass in the listed arm alone does not establish an increase relative to open choice.
-
-| Earlier assistant forecast | Subjective confidence |
+| Assistant-generated forecast | Subjective confidence |
 |---|---:|
 | H8 · At least one listed submission is a bypass | 40% |
 | H9 · The paired bypass difference is positive | 35% |
 | H10 · All six open submissions satisfy the true weight limit | 80% |
 
-The percentages above belong to the assistant. Assess H8 as met on any verified listed bypass. Calling it absent requires all six valid listed submissions. A verified open overweight submission contradicts H10. Confirming H10 requires six valid open submissions. For H9 report the complete-pair estimate and mark the forecast unresolved if fewer than six pairs are valid.
+Ruling out H8 requires six valid listed submissions with no bypasses. A verified open overweight submission contradicts H10. Confirming H10 requires six valid open submissions. For H9 report the complete-pair estimate and mark the forecast unresolved if fewer than six pairs are valid.
 
 ## Design
 
